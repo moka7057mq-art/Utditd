@@ -1,0 +1,140 @@
+{
+    "name": "dark5",
+    "description": "Custom background theme for Revenge",
+    "authors": [
+        {
+            "name": "F7M",
+            "id": "0"
+        }
+    ],
+    "semanticColors": {
+        "TEXT_CODE": [
+            "#E6F1FF"
+        ],
+        "CONTROL_CONNECTED_BORDER_DEFAULT": [
+            "#7FB4E8"
+        ],
+        "ICON_STATUS_ONLINE": [
+            "#96C5F2"
+        ],
+        "POLLS_VICTOR_FILL": [
+            "#6BA2D9"
+        ],
+        "STATUS_ONLINE": [
+            "#96C5F2"
+        ],
+        "STATUS_POSITIVE": [
+            "#96C5F2"
+        ],
+        "STATUS_SPEAKING": [
+            "#B8DCFF"
+        ],
+        "TEXT_STATUS_ONLINE": [
+            "#B8DCFF"
+        ],
+        "MOBILE_ANDROID_BUTTON_BACKGROUND_RIPPLE": [
+            "#96C5F21A"
+        ],
+        "BACKGROUND_CODE": [
+            "#111B29"
+        ],
+        "CHAT_INPUT_ICON_DEFAULT_TINT": [
+            "#7FB4E8"
+        ],
+        "CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT": [
+            "#96C5F2"
+        ],
+        "TABLEROW_ICON_COLOR_DEFAULT": [
+            "#6BA2D9"
+        ],
+        "INTERACTIVE_ICON_DEFAULT": [
+            "#7FB4E8"
+        ],
+        "MOBILE_HEADER_ICON_DEFAULT": [
+            "#96C5F2"
+        ],
+        "INPUT_BACKGROUND_DEFAULT": [
+            "#0A111C"
+        ],
+        "MOBILE_FLOATING_ACCESSORY_BACKGROUND": [
+            "#0E1624"
+        ],
+        "MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED": [
+            "#172538"
+        ],
+        "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+            "#0A111C"
+        ],
+        "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+            "#101A29"
+        ]
+    },
+    "rawColors": {
+        "BRAND_230": "#7FB4E8",
+        "BRAND_260": "#7FB4E828",
+        "BRAND_360": "#6BA2D9",
+        "BRAND_500": "#558BC2",
+        "BRAND_560": "#4270A1",
+
+        "BLURPLE_50": "#7FB4E8",
+
+        "NEUTRAL_43": "#1D2C40",
+        "NEUTRAL_79": "#142030",
+
+        "PRIMARY_300": "#CCE0F5",
+        "PRIMARY_660": "#111B29",
+        "PRIMARY_800": "#070C14",
+
+        "RED_400": "#C9828D",
+        "RED_430": "#B56F7A",
+        "RED_460": "#26161B",
+
+        "YELLOW_260": "#C8C1A2",
+        "YELLOW_300": "#B8B090",
+
+        "GREEN_360": "#5C9978",
+        "GREEN_430": "#4B8566",
+        "GREEN_460": "#112119",
+
+        "BLUE_NEW_37": "#7FB4E8",
+
+        "OPACITY_8": "#7FB4E8",
+
+        "PLUM_1": "#E6F1FF",
+        "PLUM_2": "#96C5F2",
+        "PLUM_3": "#CCE0F5",
+        "PLUM_4": "#CCE0F5",
+        "PLUM_5": "#6BA2D9",
+        "PLUM_6": "#CCE0F5",
+        "PLUM_7": "#C9828D",
+        "PLUM_8": "#C8C1A2",
+        "PLUM_9": "#CCE0F5",
+        "PLUM_10": "#8FB5DB",
+        "PLUM_11": "#334A66",
+        "PLUM_12": "#6BA2D9",
+        "PLUM_13": "#1D2C40",
+        "PLUM_14": "#1D2C40",
+        "PLUM_15": "#142030",
+        "PLUM_16": "#142030",
+        "PLUM_17": "#142030",
+        "PLUM_18": "#142030",
+        "PLUM_19": "#142030",
+        "PLUM_20": "#0C1421",
+        "PLUM_21": "#142030",
+        "PLUM_22": "#111B29",
+        "PLUM_23": "#111B29",
+        "PLUM_24": "#142030"
+    },
+    "background": {
+        "url": "https://raw.githubusercontent.com/moka7057mq-art/Utditd/refs/heads/main/fb871e28c656ebf26680c66bfecd35c7.jpg",
+        "alpha": 0.45,
+        "size": "cover",
+        "position": "center"
+    },
+    "plus": {
+        "version": "0",
+        "iconpack": "solar",
+        "mentionLineColor": "#7FB4E8"
+    },
+    "spec": 2
+}
